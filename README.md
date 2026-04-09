@@ -142,4 +142,4 @@ Open `dashboard/retail_dashboard.html` in Chrome, Firefox, or Edge.
 
 ---
 
-*Built as a complete data analyst portfolio project — Retail Sales 360*
+
